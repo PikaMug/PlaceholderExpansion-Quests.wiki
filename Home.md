@@ -25,4 +25,4 @@
 | %quests_planner_duration_[quest]% | 1.2 |
 | %quests_planner_repeat_cycle_[quest]% | 1.2 |
 
-When applicable, you must replace `[quest]` with a quest name (or ID as of version 1.2).
+When applicable, you must replace `[quest]` with a quest name (or ID as of version 1.1).
