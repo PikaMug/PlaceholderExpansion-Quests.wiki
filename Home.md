@@ -2,7 +2,7 @@
 
 ![Logo](https://i.imgur.com/APT0hkj.jpg)
 
-**PlaceholderExpansion-Quests** is an expansion which provides Quests placeholders for the PlaceholderAPI plugin, specifically:
+**PlaceholderExpansion-Quests** is an expansion which provides Quests placeholders for the [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) plugin, specifically:
 
 | Placeholder | Since Version |
 |--------------|-------------|
