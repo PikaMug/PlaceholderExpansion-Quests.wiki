@@ -19,7 +19,7 @@
 | %quests_player_current_stage_number_[quest]% | 1.0 |
 | %quests_player_can_accept_quest_[quest]% | 1.0 |
 | %quests_player_meets_requirements_to_start_[quest]% | 1.0 |
-|--------------|-------------|
+| | |
 | %quests_planner_start_time_[quest]% | 1.2 |
 | %quests_planner_end_time_[quest]% | 1.2 |
 | %quests_planner_duration_[quest]% | 1.2 |
